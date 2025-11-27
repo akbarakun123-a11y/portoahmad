@@ -1,0 +1,207 @@
+echo "# portoahmad" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/akbarakun123-a11y/portoahmad.git
+git push-u origin main
+import React from "react";
+
+// Cleaned and fixed single-file React portfolio component using Tailwind CSS
+// Paste this file as App.jsx (or replace default export in your React app).
+// Requires Tailwind CSS configured in the project (or include CDN in index.html).
+<script src="https://cdn.tailwindcss.com"></script>
+export default function Portfolio() {
+  const skills = [
+    "Microsoft Office (Word, Excel, PowerPoint)",
+    "Administrasi & Data Entry",
+    "Basic Customer Service",
+    "Manajemen Event",
+    "Komunikasi & Humas",
+    "Kerja Tim & Kolaborasi",
+    "Adaptasi Cepat",
+    "Teliti & Terorganisir",
+  ];
+
+  const experiences = [
+    {
+      role: "Admin – TreeBox Jember",
+      period: "21 Juli – 15 November 2025",
+      desc: "Membalas chat pelanggan, menginput pesanan, memberikan pelayanan ramah, dan mengatur data pemesanan harian.",
+    },
+    {
+      role: "Logistik – Event CELFEST",
+      period: "21 Maret – 5 Juli 2025",
+      desc: "Mengelola perlengkapan acara, distribusi kebutuhan teknis, dan bekerja sama dengan tim acara.",
+    },
+    {
+      role: "HUMAS – Event HUT SMASA",
+      period: "12 Mei – 4 Agustus 2025",
+      desc: "Menangani komunikasi panitia, publikasi acara, dokumentasi, dan koordinasi kebutuhan acara.",
+    },
+    {
+      role: "Sekbid 2 – OSIS SMA Negeri 1 Lumajang",
+      period: "2022 – 2023",
+      desc: "Mendukung program kerja OSIS, koordinasi internal, dan membantu pelaksanaan agenda organisasi.",
+    },
+  ];
+
+  const certificates = [
+    "Sertifikat Coursera: Basic UX",
+    "Pelatihan Administrasi Perkantoran",
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-800">
+      <header className="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 text-white shadow-xl">
+        <div className="max-w-4xl mx-auto px-6 py-6 flex items-center justify-between">
+          <div>
+            <h1 className="text-2xl font-extrabold tracking-wide drop-shadow-md">AHMAD AKBAR</h1>
+            <p className="text-sm opacity-90">FREELANCE</p>
+          </div>
+          <nav className="space-x-4 text-sm font-medium">
+            <a href="#about" className="hover:underline">Tentang</a>
+            <a href="#skills" className="hover:underline">Skill</a>
+            <a href="#pengalaman" className="hover:underline">Pengalaman</a>
+            <a href="#contact" className="hover:underline">Kontak</a>
+          </nav>
+        </div>
+      </header>
+
+      <main className="max-w-4xl mx-auto px-6 py-10">
+        {/* Hero */}
+        <section className="relative rounded-3xl overflow-hidden p-10 mb-10 bg-gradient-to-br from-white to-indigo-50 shadow-md">
+          <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-30" aria-hidden />
+
+          <div className="relative grid gap-6 md:grid-cols-2 items-center">
+            <div>
+              <p className="text-sm text-slate-500">Halo, saya</p>
+              <h2 className="text-4xl md:text-5xl font-extrabold leading-tight bg-gradient-to-r from-indigo-600 to-purple-600 text-transparent bg-clip-text">
+                AHMAD AKBAR — Freelance
+              </h2>
+              <p className="mt-4 text-slate-600">Profesional muda dengan motivasi tinggi, kemampuan komunikasi yang kuat, cepat beradaptasi, dan mampu bekerja efektif dalam lingkungan kerja dinamis. Berpengalaman dalam administrasi, pelayanan pelanggan, logistik acara, dan komunikasi. Terbiasa bekerja sesuai target, menjaga ketelitian, dan memastikan setiap tugas selesai tepat waktu.</p>
+
+              <div className="mt-6 flex gap-3">
+                <a href="#contact" className="inline-block rounded-xl px-5 py-2 bg-indigo-600 text-white font-medium shadow-md hover:scale-105 transition">Hubungi Saya</a>
+                <a href="#pengalaman" className="inline-block rounded-xl px-5 py-2 bg-white border shadow-sm font-medium hover:scale-105 transition">Lihat Pengalaman</a>
+              </div>
+
+              <div className="mt-6 text-sm text-slate-500">
+                <strong>Info Kontak:</strong>
+                <ul className="list-disc ml-5 mt-2">
+                  <li>083891907960</li>
+                  <li>akbarakun123@gmail.com</li>
+                  <li>@ahmaaada_</li>
+                  <li>Jl. Srikaya Sukodono</li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="relative bg-white rounded-3xl shadow-xl p-6 border border-indigo-100 flex flex-col items-center text-center">
+              <img
+                src="/mnt/data/WhatsApp Image 2025-07-10 at 23.50.41_243f764e.jpg"
+                alt="Foto Profil"
+                className="w-32 h-32 rounded-full object-cover border-4 border-indigo-200 shadow-md mb-4"
+              />
+              <h3 className="font-semibold text-indigo-600">Profil Singkat</h3>
+              <p className="text-sm mt-2 text-slate-600">Memiliki pengalaman dalam administrasi, pelayanan pelanggan, humas, dan manajemen event. Mampu bekerja dalam tekanan, beradaptasi cepat, serta memiliki keterampilan komunikasi yang baik.</p>
+
+              <div className="mt-4">
+                <h4 className="text-sm font-medium text-slate-700">Kemampuan Utama</h4>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {skills.map((s) => (
+                    <span key={s} className="text-xs px-3 py-1 rounded-full border bg-slate-50 hover:bg-slate-100 transition">{s}</span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="mt-4 text-sm">
+                <h4 className="font-medium">Sertifikat</h4>
+                <ul className="list-disc ml-5 mt-2 text-slate-600">
+                  {certificates.map((c) => (
+                    <li key={c}>{c}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* About */}
+        <section id="about" className="mt-12 bg-white p-6 rounded-2xl shadow-sm">
+          <h3 className="text-lg font-semibold">Tentang Saya</h3>
+          <p className="mt-2 text-slate-600 text-sm">Profesional muda dengan motivasi tinggi, memiliki kemampuan komunikasi yang kuat, cepat beradaptasi, dan mampu bekerja efektif di lingkungan kerja dinamis. Berpengalaman dalam administrasi, pelayanan pelanggan, logistik acara, dan komunikasi. Terbiasa bekerja dengan target, menjaga ketelitian, serta memastikan setiap tugas terselesaikan tepat waktu.</p>
+        </section>
+
+        {/* Skills & Education */}
+        <section id="skills" className="mt-6 grid gap-6 md:grid-cols-2">
+          <div className="bg-white p-6 rounded-2xl shadow-sm">
+            <h4 className="font-semibold">Keahlian</h4>
+            <div className="mt-3 space-y-2 text-sm text-slate-600">
+              {skills.map((s) => (
+                <div key={s} className="flex items-center justify-between">
+                  <span>{s}</span>
+                  <span className="text-xs">80%</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl shadow-sm">
+            <h4 className="font-semibold">Pendidikan</h4>
+            <div className="mt-3 text-sm text-slate-600">
+              <strong>SMA Negeri 1 Lumajang</strong>
+              <p className="text-xs mt-1">2021 – 2024</p>
+            </div>
+          </div>
+        </section>
+
+        {/* Pengalaman (as a cards list) */}
+        <section id="pengalaman" className="mt-12">
+          <h3 className="text-xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 text-transparent bg-clip-text">Pengalaman Lengkap</h3>
+
+          <div className="mt-5 grid gap-6 md:grid-cols-2">
+            {experiences.map((e) => (
+              <article key={e.role} className="relative overflow-hidden rounded-2xl shadow-md bg-white border p-5">
+                <div className="relative">
+                  <h4 className="font-semibold text-slate-800">{e.role}</h4>
+                  <p className="text-xs text-slate-400 mt-1">{e.period}</p>
+                  <p className="text-sm mt-3 text-slate-600">{e.desc}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* Certificates */}
+        <section className="mt-6 bg-white p-6 rounded-2xl shadow-sm">
+          <h3 className="font-semibold">Sertifikat & Pencapaian</h3>
+          <ul className="list-disc ml-5 mt-3 text-sm text-slate-600">
+            {certificates.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
+        </section>
+
+        {/* Contact */}
+        <section id="contact" className="mt-6 bg-white p-6 rounded-2xl shadow-sm">
+          <h3 className="font-semibold">Hubungi Saya</h3>
+          <p className="text-sm text-slate-600 mt-2">Atau chat langsung via WhatsApp: <strong>083891907960</strong></p>
+
+          <div className="mt-4">
+            <a
+              href="https://wa.me/6283891907960?text=Halo%20Akbar,%20saya%20ingin%20menghubungi%20Anda."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block px-4 py-3 rounded-lg bg-green-600 text-white text-center hover:bg-green-700 transition"
+            >
+              Chat via WhatsApp
+            </a>
+          </div>
+        </section>
+
+        <footer className="mt-10 text-center text-xs text-slate-400">© {new Date().getFullYear()} AHMAD AKBAR — Portofolio. Buat dengan ChatGPT.</footer>
+      </main>
+    </div>
+  );
+}
